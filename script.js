@@ -28,7 +28,7 @@ globalStyle.textContent = `
   .btn:hover,.small-btn:hover,.detail-links a:hover,.document-links a:hover,.certification-actions a:hover,.lab-button:hover,.experience-detail-link:hover,.next-project-link:hover,.back-link:hover{transform:translateY(-2px);filter:brightness(1.06)}
   .linkedin-inline{display:inline-flex;align-items:center;gap:8px;color:var(--accent);font-weight:700}
   .opportunity-note{margin:18px 0 0;color:#dbeafe;font-weight:650;max-width:760px}
-  .achievements-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.achievement-card{padding:24px}.achievement-card h3{margin-bottom:10px}.achievement-meta{color:var(--accent);font-weight:700;margin-bottom:9px}.achievement-card p{color:var(--muted)}
+  .achievements-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.achievement-card{padding:24px}.achievement-card h3{margin-bottom:10px}.achievement-photo{display:block;width:100%;height:auto;border-radius:12px;margin-top:14px}.achievement-card p a{color:var(--accent);text-decoration:underline}.achievement-card h3 a{text-decoration:underline;text-underline-offset:.18em}.achievement-card h3 a:hover,.achievement-card h3 a:focus-visible{color:var(--accent)}.achievement-meta{color:var(--accent);font-weight:700;margin-bottom:9px}.achievement-card p{color:var(--muted)}
   .personal-project-note{margin-top:42px;padding:22px 24px;border:1px dashed rgba(56,189,248,.35);border-radius:16px;background:rgba(56,189,248,.06)}.personal-project-note h2{color:var(--heading);font-size:1.45rem;margin-bottom:8px}.personal-project-note p{color:var(--muted);line-height:1.7;margin:0}
   .project-page-nav{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:28px}.project-page-nav .back-link{margin-bottom:0}
   .site-footer .footer-content{gap:16px;flex-wrap:wrap}.footer-linkedin{font-weight:700;color:#dbeafe}
@@ -125,9 +125,10 @@ if (highlightsSection && !document.getElementById("achievements")) {
     <div class="container">
       <div class="section-heading fade-up"><p class="section-label">Achievements</p><h2>Research, admission, and recognition</h2></div>
       <div class="achievements-grid">
-        <article class="card achievement-card fade-up"><p class="achievement-meta">Journal manuscript · Under review</p><h3>A Hybrid Tendon-Hydraulic Soft Robotic Glove for Post-Stroke Hand Rehabilitation with Bidirectional Finger Assistance</h3><p>Submitted to <em>Sensors and Actuators A: Physical</em>.</p></article>
-        <article class="card achievement-card fade-up delay-1"><p class="achievement-meta">Journal manuscript · Submitted 4 July 2026</p><h3>Integrating Servo-Controlled Soft Muscle Actuators with Tendon-Driven Mechanisms for a Teleoperated Humanoid Robotic Hand using Soft Filament Sensor</h3><p>Submitted to the <em>Journal of Intelligent & Robotic Systems</em>.</p></article>
-        <article class="card achievement-card fade-up"><p class="achievement-meta">Conference paper · ICARCV 2026</p><h3>Double-Attack Thrombectomy: A Soft-Robotic Milli-Spinner Catheter Concept for Suction-Assisted Clot-Debris Capture</h3><p>Submitted to the 2026 19th International Conference on Control, Automation, Robotics and Vision.</p></article>
+        <article class="card achievement-card fade-up"><p class="achievement-meta">Journal manuscript · Under review</p><h3><a href="projects/soft-robotic-glove.html">A Hybrid Tendon-Hydraulic Soft Robotic Glove for Post-Stroke Hand Rehabilitation with Bidirectional Finger Assistance</a></h3><p>Submitted to <em>Sensors and Actuators A: Physical</em>.</p></article>
+        <article class="card achievement-card fade-up delay-1"><p class="achievement-meta">Journal manuscript · Submitted 4 July 2026</p><h3><a href="projects/teleoperated-humanoid-hand.html">Integrating Servo-Controlled Soft Muscle Actuators with Tendon-Driven Mechanisms for a Teleoperated Humanoid Robotic Hand using Soft Filament Sensor</a></h3><p>Submitted to the <em>Journal of Intelligent & Robotic Systems</em>.</p></article>
+        <article class="card achievement-card fade-up"><p class="achievement-meta">Conference paper · ICARCV 2026</p><h3><a href="projects/double-attack-thrombectomy.html">Double-Attack Thrombectomy: A Soft-Robotic Milli-Spinner Catheter Concept for Suction-Assisted Clot-Debris Capture</a></h3><p>Accepted at the 19th International Conference on Control, Automation, Robotics and Vision. <a href="projects/double-attack-thrombectomy.html#icarcv-2026">Conference photos</a></p></article>
+        <article class="card achievement-card fade-up delay-1"><p class="achievement-meta">VinUni Tech Career Day 2026</p><h3><a href="projects/dual-lidar-uav.html">Top 6 Finalist in the Student Demo</a></h3><img class="achievement-photo" src="assets/achievements/vinuni-tech-career-day-2026.jpg" alt="Le Hai Trung presenting a quadcopter at VinUni Tech Career Day 2026" width="1080" height="720" loading="lazy" /></article>
         <article class="card achievement-card fade-up delay-1"><p class="achievement-meta">Academic recognition</p><h3>Dean’s List · Spring 2025</h3><p>Recognized for academic performance at VinUniversity.</p></article>
         <article class="card achievement-card fade-up"><p class="achievement-meta">Graduate admission</p><h3>University of Pennsylvania · Robotics</h3><p>Admitted to the University of Pennsylvania Master’s program in Robotics.</p></article>
       </div>
@@ -157,7 +158,8 @@ const projectDetails = [
   [8,"projects/automated-pen-refill-machine.html","Open the pen-refill project"],
   [9,"projects/gesture-controlled-survey-robot.html","Open the gesture survey robot project"],
   [10,"projects/minihawk-vtol.html","Open the MiniHawk VTOL project"],
-  [11,"projects/water-quality-monitoring.html","Open the water-quality monitoring project"]
+  [11,"projects/water-quality-monitoring.html","Open the water-quality monitoring project"],
+  [12,"projects/huav.html","Open the HUAV amphibious quadcopter project"]
 ];
 projectDetails.forEach(([index,url,label]) => {
   const card = document.querySelector(`#projects .project-card:nth-child(${index})`);
@@ -169,7 +171,7 @@ projectDetails.forEach(([index,url,label]) => {
 });
 
 const projectPageOrder = [
-  ["dual-lidar-uav.html","Dual-LiDAR UAV"],["teensy-quadcopter.html","Teensy 4.1 Quadcopter"],["soft-robotic-glove.html","Soft Robotic Glove"],["teleoperated-humanoid-hand.html","Teleoperated Humanoid Hand"],["double-attack-thrombectomy.html","Mechanical Thrombectomy"],["soft-actuator-thrombectomy-catheter.html","ICRA 2027 Thrombectomy Catheter"],["tool-interchange-arm.html","Tool-Interchange Arm"],["automated-pen-refill-machine.html","Pen Refill Machine"],["gesture-controlled-survey-robot.html","Gesture-Controlled Survey Robot"],["minihawk-vtol.html","MiniHawk VTOL"],["water-quality-monitoring.html","Water-Quality Monitoring System"]
+  ["dual-lidar-uav.html","Dual-LiDAR UAV"],["teensy-quadcopter.html","Teensy 4.1 Quadcopter"],["soft-robotic-glove.html","Soft Robotic Glove"],["teleoperated-humanoid-hand.html","Teleoperated Humanoid Hand"],["double-attack-thrombectomy.html","Mechanical Thrombectomy"],["soft-actuator-thrombectomy-catheter.html","ICRA 2027 Thrombectomy Catheter"],["tool-interchange-arm.html","Tool-Interchange Arm"],["automated-pen-refill-machine.html","Pen Refill Machine"],["gesture-controlled-survey-robot.html","Gesture-Controlled Survey Robot"],["minihawk-vtol.html","MiniHawk VTOL"],["water-quality-monitoring.html","Water-Quality Monitoring System"],["huav.html","HUAV Amphibious Quadcopter"]
 ];
 const currentProjectFile = window.location.pathname.split("/").pop();
 const currentProjectIndex = projectPageOrder.findIndex(([file]) => file === currentProjectFile);

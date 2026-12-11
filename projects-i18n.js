@@ -76,6 +76,13 @@
       meta: "Học kỳ Thu 2023 · Nhóm 5 người · Lập kế hoạch, Thiết kế Cơ khí, Chế tạo · Đã hoàn thành",
       description: "Mô-đun đa cảm biến chất lượng nước được triển khai tại nhiều nguồn nước khác nhau để tạo bản đồ địa lý trực tiếp, với công việc thiết kế tập trung vào đóng gói nhỏ gọn, quản lý nguồn, độ nhất quán của cảm biến và trực quan hóa dữ liệu.",
       tags: ["Cảm biến nước", "Trực quan hóa dữ liệu", "Chế tạo 3D", "IoT", "Lập bản đồ"]
+    },
+    {
+      title: "Quadcopter luỡng cư HUAV",
+      type: "UAV / Robot luỡng cư",
+      meta: "Dự án nhóm",
+      description: "Mẫu thử luỡng cư có thể bay như quadcopter và lướt trên mặt nước như thuyền.",
+      tags: ["Quadcopter", "Robot luỡng cư", "Chế tạo mẫu"]
     }
   ];
 
